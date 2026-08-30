@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /product-details.html
+
+Sitemap: https://www.hdherramientas.com.ar/sitemap.xml
